@@ -38,4 +38,4 @@ GitHub loads one page at a time. Counts cover only that page, so a repository ca
 
 The extension reads the rows GitHub has already loaded. It saves only the grouping preference in Chrome's local storage. It makes no network requests and needs no access token or background process.
 
-[MIT license](LICENSE)
+[Privacy policy](PRIVACY.md) · [MIT license](LICENSE)
