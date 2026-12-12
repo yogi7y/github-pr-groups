@@ -1,0 +1,97 @@
+.ghpr-controls, .ghpr-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.ghpr-controls {
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-inline: 8px;
+}
+
+.ghpr-toggle {
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.ghpr-controls button {
+  background: none;
+  border: 0;
+  padding: 4px 0;
+  font: inherit;
+  color: var(--fgColor-accent, LinkText);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.ghpr-controls button:hover {
+  text-decoration: underline;
+}
+
+.ghpr-list {
+  display: flex !important;
+  flex-direction: column;
+}
+
+.ghpr-list > [data-ghpr-row] {
+  order: var(--ghpr-order);
+}
+
+.ghpr-list > [data-ghpr-collapsed] {
+  display: none !important;
+}
+
+.ghpr-heading {
+  background: var(--bgColor-muted, Canvas);
+  color: var(--fgColor-default, CanvasText);
+  border-block: 1px solid var(--borderColor-muted, GrayText);
+  font-size: 14px;
+  font-weight: 600;
+  list-style: none;
+}
+
+.ghpr-heading h3 {
+  margin: 0;
+  font: inherit;
+}
+
+.ghpr-heading button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 8px 16px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.ghpr-controls button:focus-visible, .ghpr-heading button:focus-visible {
+  outline: 2px solid var(--focus-outlineColor, Highlight);
+  outline-offset: -2px;
+}
+
+.ghpr-heading button::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  margin-inline-end: 12px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+}
+
+.ghpr-heading button[aria-expanded="true"]::before {
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.ghpr-heading span {
+  margin-inline-start: 8px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--fgColor-muted, GrayText);
+}
